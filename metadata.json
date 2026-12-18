@@ -1,0 +1,6 @@
+{
+  "name": "FUTUREX",
+  "description": "An AI-powered decision intelligence platform for exploring possible future scenarios, risks, hidden consequences, and butterfly-effect variations before making life's biggest decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
